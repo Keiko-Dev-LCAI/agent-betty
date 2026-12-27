@@ -1,0 +1,16 @@
+{
+  "id": "office",
+  "name": "Office / services",
+  "categories": [
+    {"name": "Software subscriptions", "tax": false},
+    {"name": "Rent", "tax": false},
+    {"name": "Utilities", "tax": false},
+    {"name": "Payroll provider fees", "tax": false},
+    {"name": "Professional fees", "tax": false}
+  ],
+  "fields": [
+    {"name": "Cost center", "record": "bill", "type": "text", "required": false, "show": true, "options": ""},
+    {"name": "Service", "record": "vendor", "type": "text", "required": false, "show": true, "options": ""}
+  ],
+  "vendor_types": ["Software", "Landlord", "Professional"]
+}

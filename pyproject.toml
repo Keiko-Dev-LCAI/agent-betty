@@ -1,0 +1,12 @@
+[tool.ruff]
+target-version = "py312"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["ASYNC", "S"]
+
+# S101 flags every assert. Tests speak in asserts (6600 of them).
+# An inline noqa on each one would hide later edits. App code is not exempt.
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+"tests_live/**" = ["S101"]

@@ -1,0 +1,16 @@
+{
+  "id": "retail",
+  "name": "Retail shop / café",
+  "categories": [
+    {"name": "Inventory", "tax": true},
+    {"name": "Packaging", "tax": true},
+    {"name": "Utilities", "tax": false},
+    {"name": "Rent", "tax": false},
+    {"name": "Card fees", "tax": false}
+  ],
+  "fields": [
+    {"name": "Register", "record": "bill", "type": "text", "required": false, "show": true, "options": ""},
+    {"name": "Supplier account", "record": "vendor", "type": "text", "required": false, "show": false, "options": ""}
+  ],
+  "vendor_types": ["Supplier", "Landlord", "Utility"]
+}

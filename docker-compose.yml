@@ -1,0 +1,133 @@
+# App and Betty's browser. Do not add a sample-biller service.
+# The sample biller is mounted in the app when SAMPLE_BILLER_HOST is set.
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      PORT: "8080"
+      DATA_DIR: /data
+      # Practice copy: no key, sample biller only. For your own business set
+      # BETTY_MODE=self-hosted, OWNER_WALLET, and BETTY_AI=live. See the README.
+      BETTY_MODE: ${BETTY_MODE:-demo}
+      BETTY_AI: ${BETTY_AI:-mock}
+      DEMO_PUBLIC: ${DEMO_PUBLIC:-}
+      OWNER_WALLET: ${OWNER_WALLET:-}
+      LIGHTCHAIN_API_KEY: ${LIGHTCHAIN_API_KEY:-}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      BROWSER_URL: http://betty-browser:3000
+      BROWSER_TOKEN: ${BROWSER_TOKEN:-}
+      BROWSER_RUN_TIMEOUT_SECONDS: "1800"
+      SAMPLE_BILLER_HOST: ${SAMPLE_BILLER_HOST-biller.test}
+      SAMPLE_BILLER_ORIGIN: ${SAMPLE_BILLER_ORIGIN-http://biller.test:8080}
+      SAMPLE_BILLER_RESET_TOKEN: ${SAMPLE_BILLER_RESET_TOKEN:-}
+    volumes:
+      - betty-data:/data
+      - betty-token:/token
+    command:
+      - sh
+      - -c
+      - |
+        if [ -z "$$BROWSER_TOKEN" ]; then
+          if [ -s /token/browser.token ]; then
+            BROWSER_TOKEN=$$(cat /token/browser.token)
+          else
+            BROWSER_TOKEN=$$(python -c 'import secrets; print(secrets.token_urlsafe(32))')
+          fi
+          # The browser runs as uid 10001. It sees the file only once it can read it.
+          umask 077
+          printf '%s' "$$BROWSER_TOKEN" > /token/browser.token.new
+          chown 10001:10001 /token/browser.token.new
+          mv /token/browser.token.new /token/browser.token
+          export BROWSER_TOKEN
+        fi
+        python /app/claim_data.py
+        exec setpriv --reuid=10001 --regid=10001 --init-groups --no-new-privs uvicorn server:app --host 0.0.0.0 --port $${PORT:-8080}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('PORT','8080')+'/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    depends_on:
+      betty-browser:
+        condition: service_started
+    networks:
+      betty:
+        # Chromium opens the name "app" over https only, so the sample biller has its own name.
+        aliases:
+          - biller.test
+  betty-browser:
+    build:
+      context: .
+      dockerfile: betty_browser/Dockerfile
+    # Playwright's seccomp profile lets Chromium keep its sandbox. Do not pass --no-sandbox.
+    init: true
+    ipc: host
+    security_opt:
+      - seccomp=betty_browser/seccomp_profile.json
+    expose:
+      - "3000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('PORT','3000')+'/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    environment:
+      PORT: "3000"
+      BROWSER_DRIVER: playwright
+      BROWSER_TOKEN: ${BROWSER_TOKEN:-}
+      BROWSER_RUN_TIMEOUT_SECONDS: "1800"
+      # Same host as the app. Without it the browser never tells the sample
+      # site which company is signed in, so autopay lasts for one sign-in.
+      SAMPLE_BILLER_HOST: ${SAMPLE_BILLER_HOST-biller.test}
+      # Demo refuses every host until ALLOWED_HOSTS is set. The practice copy
+      # allows only the app service, which serves the sample biller.
+      BETTY_MODE: ${BETTY_MODE:-demo}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS-biller.test}
+    volumes:
+      - betty-token:/token:ro
+    command:
+      - sh
+      - -c
+      - |
+        if [ -z "$$BROWSER_TOKEN" ]; then
+          n=0
+          while [ ! -s /token/browser.token ] || [ ! -r /token/browser.token ]; do
+            n=$$((n + 1))
+            if [ "$$n" -gt 150 ]; then
+              echo "The browser token is not ready." >&2
+              exit 1
+            fi
+            sleep 0.2
+          done
+          BROWSER_TOKEN=$$(cat /token/browser.token)
+          export BROWSER_TOKEN
+        fi
+        exec uvicorn betty_browser.server:app --host 0.0.0.0 --port $${PORT:-3000}
+    networks:
+      - betty
+  betty-supplier:
+    build: ./sample_supplier
+    ports:
+      - "127.0.0.1:8090:8090"
+    environment:
+      PORT: "8090"
+      BETTY_URL: http://app:8080
+      BETTY_AGENT_KEY: ${BETTY_AGENT_KEY:-}
+      SUPPLIER_LCAI_ADDRESS: ${SUPPLIER_LCAI_ADDRESS:-}
+      SUPPLIER_PUBLIC_URL: ${SUPPLIER_PUBLIC_URL:-http://localhost:8090}
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    networks:
+      - betty
+networks:
+  betty:
+volumes:
+  betty-data:
+  betty-token:

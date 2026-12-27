@@ -1,0 +1,6 @@
+[deploy]
+startCommand = "sh -c 'uvicorn betty_browser.server:app --host :: --port ${PORT:-3000}'"
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5

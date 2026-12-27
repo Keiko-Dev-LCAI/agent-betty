@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agent Betty extension</title>
+  <style>
+    body { font: 16px/1.45 sans-serif; margin: 24px; max-width: 40rem; color: #1c1633; }
+    button { background: #24185f; color: #fff; border: 0; border-radius: 6px; padding: 8px 12px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Agent Betty <span>Preview</span></h1>
+  <p>Desktop Chrome, Edge, or Brave only. Load this folder unpacked. The computer must stay on. This is unproven on real banks and free to run. It is not in the Chrome Web Store.</p>
+  <p>The shipped copy talks only to https://agentbetty.win. A self-hosted copy adds its origin to <code>externally_connectable</code> in manifest.json before Load unpacked, then saves that origin here.</p>
+  <form>
+    <label>Self-hosted origin <input name="origin" placeholder="https://betty.example"></label>
+    <button type="submit">Save origin</button>
+  </form>
+  <p id="saved"></p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

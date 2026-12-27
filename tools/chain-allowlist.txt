@@ -1,0 +1,3 @@
+0x833589fcd6edb6e08f4c7c32d4f71b54bda02913 # Base mainnet USDC contract. Public source: https://developers.circle.com/stablecoins/usdc-contract-addresses
+0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef # ERC-20 Transfer event topic. Public source: https://eips.ethereum.org/EIPS/eip-20
+0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5 # EIP-3009 AuthorizationUsed event topic. Public source: https://eips.ethereum.org/EIPS/eip-3009

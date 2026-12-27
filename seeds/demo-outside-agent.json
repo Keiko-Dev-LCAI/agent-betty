@@ -1,0 +1,6 @@
+{
+  "card_url": "https://practice-agent.example/card.json",
+  "skill_id": "practice-check",
+  "name": "Practice Agent",
+  "skill_name": "Practice check"
+}

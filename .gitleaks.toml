@@ -1,0 +1,24 @@
+title = "Agent Betty"
+minVersion = "8.30.1"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "chain-address"
+description = "An 0x value of 40 hex digits"
+regex = '''(?i)\b0x[0-9a-f]{40}\b'''
+keywords = ["0x"]
+
+[[rules]]
+id = "chain-id-64"
+description = "An 0x value of 64 hex digits"
+regex = '''(?i)\b0x[0-9a-f]{64}\b'''
+keywords = ["0x"]
+
+# Chrome pins the extension id with this public key. It is not a secret.
+# Public source: https://developer.chrome.com/docs/extensions/reference/manifest/key
+[allowlist]
+stopwords = [
+'''MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzVqWANO1lzRz23YDFPVrNtwclvXpNnOFrle7ikn/AuEvQ3AUWhWUidYfXAIAXKaldZPxVYtlkI2hjvO3kVDsOJ54/V628KBm7uzEk0VgtobWtfhZW8y6bOulk091uxbk5n3bi5tD9wMrxHwy2zkDtQR8hYzsE/NLlMb5Z0L4tDAkLAV+UxWGwB5dLQKLKCcBQgVuo5jeY5NRvRHCxMCsTYOfKjtVLSwT7Z7pu2/7c0sCp9L5RQWikwcfy6k297hQ9OALzAmD4c4bcRsf2d9gfVXP/0pebg/m1v1BKuxcCKZrZITG909i4GyW8N6J48bmA9KtX0XviARYz+KI/UOHQQIDAQAB'''
+]

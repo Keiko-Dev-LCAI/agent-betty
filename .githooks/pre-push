@@ -1,0 +1,29 @@
+#!/bin/sh
+# Before a push: personal-info guard, a fresh mirror of all history,
+# the fragment scan, the working tree, and pip-audit on the requirement
+# files. A known hole fails the push. The scanner binary stays off the image.
+root=$(git rev-parse --show-toplevel) || exit 1
+fail=0
+"$root/tools/pii-guard.sh" --all --author || fail=1
+mirror=$(mktemp -d /tmp/ab-mirror-XXXXXX) || exit 1
+cleanup() { rm -rf "$mirror"; }
+trap cleanup EXIT
+git clone --mirror "$root" "$mirror/repo.git" >/dev/null || exit 1
+python3 "$root/tools/secret_scan.py" --history --source "$mirror/repo.git" || fail=1
+deep="${PII_DEEP_SCAN:-$(git config --path --get pii.deepscan)}"
+if [ ! -f "$deep" ]; then
+  echo "[PII-GUARD BLOCKED] the deep scan is missing. Name its file with: git config --global pii.deepscan FILE" >&2
+  fail=1
+else
+  python3 "$deep" "$mirror/repo.git" || fail=1
+fi
+python3 "$root/tools/secret_scan.py" --worktree --source "$root" || fail=1
+audit="${PIP_AUDIT_BIN:-/tmp/ab-oss-venv/bin/pip-audit}"
+if [ ! -x "$audit" ]; then
+  echo "pip-audit is not installed" >&2
+  fail=1
+else
+  "$audit" -r "$root/requirements.txt" --progress-spinner off || fail=1
+  "$audit" -r "$root/betty_browser/requirements.txt" --progress-spinner off || fail=1
+fi
+exit "$fail"

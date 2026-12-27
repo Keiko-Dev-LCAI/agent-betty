@@ -1,0 +1,36 @@
+/* Six short motions. Transforms only, so the page does not jump. */
+.hero-art { position: relative; }
+.motion-hello .betty-full { animation: ab-float 4s ease-in-out infinite; }
+.bubble {
+  position: absolute; left: 18%; bottom: 12%; width: 14px; height: 14px; border-radius: 50%;
+  background: #5B4BFF; opacity: .35; animation: ab-bubble 7s linear infinite; pointer-events: none;
+}
+.bubble:nth-child(2) { left: 48%; width: 10px; height: 10px; background: #DD00AC; animation-duration: 9s; animation-delay: -3s; }
+.bubble:nth-child(3) { left: 72%; width: 8px; height: 8px; background: #EE11FB; animation-duration: 6s; animation-delay: -1s; }
+.motion-spin { width: 28px; height: 28px; vertical-align: middle; animation: ab-spin 2.4s linear infinite; }
+.motion-job { display: flex; align-items: center; gap: .5rem; }
+.motion-stamp { animation: ab-slam .42s cubic-bezier(.55, 0, .75, .2) both; display: inline-block; }
+.motion-paid { font-weight: 800; }
+.motion-paid.go { animation: ab-pop .35s cubic-bezier(.2, 1.6, .4, 1) both; }
+.confetti { position: relative; height: 0; }
+.confetti i {
+  position: absolute; width: 8px; height: 12px; border-radius: 2px; opacity: 0;
+  animation: ab-conf 1.3s cubic-bezier(.15, .7, .4, 1) forwards;
+}
+.toast.motion-in { animation: ab-slide .45s cubic-bezier(.2, 1.2, .4, 1) both; }
+@keyframes ab-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-9px) rotate(-1.2deg); } }
+@keyframes ab-bubble { from { transform: translateY(0); } to { transform: translateY(-180px); opacity: 0; } }
+@keyframes ab-spin { to { transform: rotate(360deg); } }
+@keyframes ab-slam { 0% { transform: rotate(-14deg) scale(2); opacity: 0; } 70% { opacity: 1; } 100% { transform: rotate(-8deg) scale(1); opacity: 1; } }
+@keyframes ab-pop { from { transform: scale(.6); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ab-conf { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
+@keyframes ab-slide { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .motion-hello .betty-full, .bubble, .motion-spin, .motion-stamp, .motion-paid, .toast, .confetti i {
+    animation: none !important; opacity: 1; transform: none;
+  }
+}
+@media print {
+  .bubble, .motion-spin, .confetti, .motion-job { display: none !important; }
+  .motion-stamp, .motion-hello .betty-full { animation: none !important; transform: none !important; }
+}

@@ -1,0 +1,6 @@
+# Pictures whose signed "made by" label looks like a key. The owner approved exactly these four.
+# One changed byte or another path puts a picture back under the key scan.
+ebad24c4d44feb6f18624199e63e284f40a094cedda6e6c46396a17990564a0d  static/brand/helpers/badge-inventory.png
+9f9f60ca7b070f16010bd4234fb507e9156ed277479f0a7b8502fb687c1d89af  static/brand/helpers/badge-social.png
+7c816a184cd6552a56a4f2f1bd07d73e76b0e06c687d448a363b0e01ce62fb53  static/brand/helpers/badge-web.png
+5c02b7493cba14beb4ee85af52cbda7a661e9bd9e6bafb23cc666e2a6816d904  static/brand/helpers/staff-meeting.png

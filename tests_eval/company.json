@@ -1,0 +1,1619 @@
+{
+  "format": "agentbetty-ask-eval-1",
+  "today": "2026-08-19",
+  "tz": "America/Denver",
+  "docs": {
+    "bills": [
+      {
+        "id": "b-bk-4100",
+        "invoice_number": "BK-4100",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 3775
+      },
+      {
+        "id": "b-bk-4101",
+        "invoice_number": "BK-4101",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 5150
+      },
+      {
+        "id": "b-bk-4102",
+        "invoice_number": "BK-4102",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 6525
+      },
+      {
+        "id": "b-bk-4103",
+        "invoice_number": "BK-4103",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 7900
+      },
+      {
+        "id": "b-bk-4104",
+        "invoice_number": "BK-4104",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 9275
+      },
+      {
+        "id": "b-bk-4105",
+        "invoice_number": "BK-4105",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 10650
+      },
+      {
+        "id": "b-bk-4106",
+        "invoice_number": "BK-4106",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 12025
+      },
+      {
+        "id": "b-bk-4107",
+        "invoice_number": "BK-4107",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 13400
+      },
+      {
+        "id": "b-bk-4108",
+        "invoice_number": "BK-4108",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 14775
+      },
+      {
+        "id": "b-bk-4109",
+        "invoice_number": "BK-4109",
+        "vendor_id": "v-bramble",
+        "vendor_name": "Bramblekiln Supply",
+        "category": "Grain",
+        "status": "Paid",
+        "due_date": "2026-08-20",
+        "invoice_date": "2026-08-10",
+        "paid_date": "2026-08-18",
+        "amount_cents": 16150
+      },
+      {
+        "id": "b-lw-4110",
+        "invoice_number": "LW-4110",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 17525
+      },
+      {
+        "id": "b-lw-4111",
+        "invoice_number": "LW-4111",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 18900
+      },
+      {
+        "id": "b-lw-4112",
+        "invoice_number": "LW-4112",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 20275
+      },
+      {
+        "id": "b-lw-4113",
+        "invoice_number": "LW-4113",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 21650
+      },
+      {
+        "id": "b-lw-4114",
+        "invoice_number": "LW-4114",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 23025
+      },
+      {
+        "id": "b-lw-4115",
+        "invoice_number": "LW-4115",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 24400
+      },
+      {
+        "id": "b-lw-4116",
+        "invoice_number": "LW-4116",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 25775
+      },
+      {
+        "id": "b-lw-4117",
+        "invoice_number": "LW-4117",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 27150
+      },
+      {
+        "id": "b-lw-4118",
+        "invoice_number": "LW-4118",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 28525
+      },
+      {
+        "id": "b-lw-4119",
+        "invoice_number": "LW-4119",
+        "vendor_id": "v-lumen",
+        "vendor_name": "Lumenwick Glassworks",
+        "category": "Glass",
+        "status": "Paid",
+        "due_date": "2026-08-20",
+        "invoice_date": "2026-08-10",
+        "paid_date": "2026-08-18",
+        "amount_cents": 29900
+      },
+      {
+        "id": "b-pt-4120",
+        "invoice_number": "PT-4120",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 31275
+      },
+      {
+        "id": "b-pt-4121",
+        "invoice_number": "PT-4121",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 32650
+      },
+      {
+        "id": "b-pt-4122",
+        "invoice_number": "PT-4122",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 34025
+      },
+      {
+        "id": "b-pt-4123",
+        "invoice_number": "PT-4123",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 35400
+      },
+      {
+        "id": "b-pt-4124",
+        "invoice_number": "PT-4124",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 36775
+      },
+      {
+        "id": "b-pt-4125",
+        "invoice_number": "PT-4125",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 38150
+      },
+      {
+        "id": "b-pt-4126",
+        "invoice_number": "PT-4126",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 39525
+      },
+      {
+        "id": "b-pt-4127",
+        "invoice_number": "PT-4127",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 40900
+      },
+      {
+        "id": "b-pt-4128",
+        "invoice_number": "PT-4128",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 42275
+      },
+      {
+        "id": "b-pt-4129",
+        "invoice_number": "PT-4129",
+        "vendor_id": "v-plover",
+        "vendor_name": "Ploverthread Mills",
+        "category": "Thread",
+        "status": "Paid",
+        "due_date": "2026-08-20",
+        "invoice_date": "2026-08-10",
+        "paid_date": "2026-08-18",
+        "amount_cents": 43650
+      },
+      {
+        "id": "b-sm-4130",
+        "invoice_number": "SM-4130",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 45025
+      },
+      {
+        "id": "b-sm-4131",
+        "invoice_number": "SM-4131",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 46400
+      },
+      {
+        "id": "b-sm-4132",
+        "invoice_number": "SM-4132",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 47775
+      },
+      {
+        "id": "b-sm-4133",
+        "invoice_number": "SM-4133",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 49150
+      },
+      {
+        "id": "b-sm-4134",
+        "invoice_number": "SM-4134",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 50525
+      },
+      {
+        "id": "b-sm-4135",
+        "invoice_number": "SM-4135",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 51900
+      },
+      {
+        "id": "b-sm-4136",
+        "invoice_number": "SM-4136",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 53275
+      },
+      {
+        "id": "b-sm-4137",
+        "invoice_number": "SM-4137",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 54650
+      },
+      {
+        "id": "b-sm-4138",
+        "invoice_number": "SM-4138",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 56025
+      },
+      {
+        "id": "b-sm-4139",
+        "invoice_number": "SM-4139",
+        "vendor_id": "v-sable",
+        "vendor_name": "Sablemalt Works",
+        "category": "Malt",
+        "status": "Paid",
+        "due_date": "2026-08-20",
+        "invoice_date": "2026-08-10",
+        "paid_date": "2026-08-18",
+        "amount_cents": 57400
+      },
+      {
+        "id": "b-qc-4140",
+        "invoice_number": "QC-4140",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 58775
+      },
+      {
+        "id": "b-qc-4141",
+        "invoice_number": "QC-4141",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 60150
+      },
+      {
+        "id": "b-qc-4142",
+        "invoice_number": "QC-4142",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 61525
+      },
+      {
+        "id": "b-qc-4143",
+        "invoice_number": "QC-4143",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 62900
+      },
+      {
+        "id": "b-qc-4144",
+        "invoice_number": "QC-4144",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 64275
+      },
+      {
+        "id": "b-qc-4145",
+        "invoice_number": "QC-4145",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 65650
+      },
+      {
+        "id": "b-qc-4146",
+        "invoice_number": "QC-4146",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 67025
+      },
+      {
+        "id": "b-qc-4147",
+        "invoice_number": "QC-4147",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 68400
+      },
+      {
+        "id": "b-qc-4148",
+        "invoice_number": "QC-4148",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 69775
+      },
+      {
+        "id": "b-qc-4149",
+        "invoice_number": "QC-4149",
+        "vendor_id": "v-quill",
+        "vendor_name": "Quillcork Paper",
+        "category": "Paper",
+        "status": "Paid",
+        "due_date": "2026-08-20",
+        "invoice_date": "2026-08-10",
+        "paid_date": "2026-08-18",
+        "amount_cents": 71150
+      },
+      {
+        "id": "b-dc-4150",
+        "invoice_number": "DC-4150",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 72525
+      },
+      {
+        "id": "b-dc-4151",
+        "invoice_number": "DC-4151",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 73900
+      },
+      {
+        "id": "b-dc-4152",
+        "invoice_number": "DC-4152",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 75275
+      },
+      {
+        "id": "b-dc-4153",
+        "invoice_number": "DC-4153",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 76650
+      },
+      {
+        "id": "b-dc-4154",
+        "invoice_number": "DC-4154",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 78025
+      },
+      {
+        "id": "b-dc-4155",
+        "invoice_number": "DC-4155",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 79400
+      },
+      {
+        "id": "b-dc-4156",
+        "invoice_number": "DC-4156",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 80775
+      },
+      {
+        "id": "b-dc-4157",
+        "invoice_number": "DC-4157",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 82150
+      },
+      {
+        "id": "b-dc-4158",
+        "invoice_number": "DC-4158",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 83525
+      },
+      {
+        "id": "b-dc-4159",
+        "invoice_number": "DC-4159",
+        "vendor_id": "v-drift",
+        "vendor_name": "Driftline Cordage",
+        "category": "Cord",
+        "status": "Paid",
+        "due_date": "2026-08-14",
+        "invoice_date": "2026-08-02",
+        "paid_date": "2026-08-12",
+        "amount_cents": 84900
+      },
+      {
+        "id": "b-mc-4160",
+        "invoice_number": "MC-4160",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 86275
+      },
+      {
+        "id": "b-mc-4161",
+        "invoice_number": "MC-4161",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 87650
+      },
+      {
+        "id": "b-mc-4162",
+        "invoice_number": "MC-4162",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 89025
+      },
+      {
+        "id": "b-mc-4163",
+        "invoice_number": "MC-4163",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 90400
+      },
+      {
+        "id": "b-mc-4164",
+        "invoice_number": "MC-4164",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 91775
+      },
+      {
+        "id": "b-mc-4165",
+        "invoice_number": "MC-4165",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 93150
+      },
+      {
+        "id": "b-mc-4166",
+        "invoice_number": "MC-4166",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 94525
+      },
+      {
+        "id": "b-mc-4167",
+        "invoice_number": "MC-4167",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 95900
+      },
+      {
+        "id": "b-mc-4168",
+        "invoice_number": "MC-4168",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 97275
+      },
+      {
+        "id": "b-mc-4169",
+        "invoice_number": "MC-4169",
+        "vendor_id": "v-moss",
+        "vendor_name": "Mossbar Clay",
+        "category": "Clay",
+        "status": "Paid",
+        "due_date": "2026-08-14",
+        "invoice_date": "2026-08-02",
+        "paid_date": "2026-08-12",
+        "amount_cents": 98650
+      },
+      {
+        "id": "b-ft-4170",
+        "invoice_number": "FT-4170",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 100025
+      },
+      {
+        "id": "b-ft-4171",
+        "invoice_number": "FT-4171",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 101400
+      },
+      {
+        "id": "b-ft-4172",
+        "invoice_number": "FT-4172",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 102775
+      },
+      {
+        "id": "b-ft-4173",
+        "invoice_number": "FT-4173",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 104150
+      },
+      {
+        "id": "b-ft-4174",
+        "invoice_number": "FT-4174",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 105525
+      },
+      {
+        "id": "b-ft-4175",
+        "invoice_number": "FT-4175",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 106900
+      },
+      {
+        "id": "b-ft-4176",
+        "invoice_number": "FT-4176",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 108275
+      },
+      {
+        "id": "b-ft-4177",
+        "invoice_number": "FT-4177",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 109650
+      },
+      {
+        "id": "b-ft-4178",
+        "invoice_number": "FT-4178",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 111025
+      },
+      {
+        "id": "b-ft-4179",
+        "invoice_number": "FT-4179",
+        "vendor_id": "v-fennel",
+        "vendor_name": "Fenneltwine Goods",
+        "category": "Spice",
+        "status": "Paid",
+        "due_date": "2026-08-14",
+        "invoice_date": "2026-08-02",
+        "paid_date": "2026-08-12",
+        "amount_cents": 112400
+      },
+      {
+        "id": "b-cl-4180",
+        "invoice_number": "CL-4180",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 113775
+      },
+      {
+        "id": "b-cl-4181",
+        "invoice_number": "CL-4181",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 115150
+      },
+      {
+        "id": "b-cl-4182",
+        "invoice_number": "CL-4182",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 116525
+      },
+      {
+        "id": "b-cl-4183",
+        "invoice_number": "CL-4183",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 117900
+      },
+      {
+        "id": "b-cl-4184",
+        "invoice_number": "CL-4184",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 119275
+      },
+      {
+        "id": "b-cl-4185",
+        "invoice_number": "CL-4185",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 120650
+      },
+      {
+        "id": "b-cl-4186",
+        "invoice_number": "CL-4186",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 122025
+      },
+      {
+        "id": "b-cl-4187",
+        "invoice_number": "CL-4187",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 123400
+      },
+      {
+        "id": "b-cl-4188",
+        "invoice_number": "CL-4188",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 124775
+      },
+      {
+        "id": "b-cl-4189",
+        "invoice_number": "CL-4189",
+        "vendor_id": "v-copper",
+        "vendor_name": "Copperlane Tins",
+        "category": "Tin",
+        "status": "Paid",
+        "due_date": "2026-08-14",
+        "invoice_date": "2026-08-02",
+        "paid_date": "2026-08-12",
+        "amount_cents": 126150
+      },
+      {
+        "id": "b-ab-4190",
+        "invoice_number": "AB-4190",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2026-07-12",
+        "invoice_date": "2026-07-02",
+        "paid_date": "2026-07-14",
+        "amount_cents": 127525
+      },
+      {
+        "id": "b-ab-4191",
+        "invoice_number": "AB-4191",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2026-03-18",
+        "invoice_date": "2026-03-04",
+        "paid_date": "2026-03-19",
+        "amount_cents": 128900
+      },
+      {
+        "id": "b-ab-4192",
+        "invoice_number": "AB-4192",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2025-04-09",
+        "invoice_date": "2025-03-28",
+        "paid_date": "2025-04-11",
+        "amount_cents": 130275
+      },
+      {
+        "id": "b-ab-4193",
+        "invoice_number": "AB-4193",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2024-11-02",
+        "invoice_date": "2024-10-20",
+        "paid_date": "2024-11-06",
+        "amount_cents": 131650
+      },
+      {
+        "id": "b-ab-4194",
+        "invoice_number": "AB-4194",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2025-09-15",
+        "invoice_date": "2025-09-01",
+        "paid_date": "2025-09-16",
+        "amount_cents": 133025
+      },
+      {
+        "id": "b-ab-4195",
+        "invoice_number": "AB-4195",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2024-06-08",
+        "invoice_date": "2024-05-20",
+        "paid_date": "2024-06-09",
+        "amount_cents": 134400
+      },
+      {
+        "id": "b-ab-4196",
+        "invoice_number": "AB-4196",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2023-12-14",
+        "invoice_date": "2023-12-01",
+        "paid_date": "2023-12-15",
+        "amount_cents": 135775
+      },
+      {
+        "id": "b-ab-4197",
+        "invoice_number": "AB-4197",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Unpaid",
+        "due_date": "2026-09-16",
+        "invoice_date": "2026-08-11",
+        "paid_date": "",
+        "amount_cents": 137150
+      },
+      {
+        "id": "b-ab-4198",
+        "invoice_number": "AB-4198",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Unpaid",
+        "due_date": "2026-07-03",
+        "invoice_date": "2026-06-20",
+        "paid_date": "",
+        "amount_cents": 138525
+      },
+      {
+        "id": "b-ab-4199",
+        "invoice_number": "AB-4199",
+        "vendor_id": "v-ash",
+        "vendor_name": "Ashmere Boards",
+        "category": "Board",
+        "status": "Paid",
+        "due_date": "2026-08-14",
+        "invoice_date": "2026-08-02",
+        "paid_date": "2026-08-12",
+        "amount_cents": 139900
+      }
+    ],
+    "vendors": [
+      {
+        "id": "v-bramble",
+        "legal_name": "Bramblekiln Supply",
+        "dba": "",
+        "category": "Grain",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-lumen",
+        "legal_name": "Lumenwick Glassworks",
+        "dba": "",
+        "category": "Glass",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-plover",
+        "legal_name": "Ploverthread Mills",
+        "dba": "",
+        "category": "Thread",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-sable",
+        "legal_name": "Sablemalt Works",
+        "dba": "",
+        "category": "Malt",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-quill",
+        "legal_name": "Quillcork Paper",
+        "dba": "",
+        "category": "Paper",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-drift",
+        "legal_name": "Driftline Cordage",
+        "dba": "",
+        "category": "Cord",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-moss",
+        "legal_name": "Mossbar Clay",
+        "dba": "",
+        "category": "Clay",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-fennel",
+        "legal_name": "Fenneltwine Goods",
+        "dba": "",
+        "category": "Spice",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-copper",
+        "legal_name": "Copperlane Tins",
+        "dba": "",
+        "category": "Tin",
+        "phone": "",
+        "email": ""
+      },
+      {
+        "id": "v-ash",
+        "legal_name": "Ashmere Boards",
+        "dba": "",
+        "category": "Board",
+        "phone": "",
+        "email": ""
+      }
+    ],
+    "contacts": [],
+    "policies": [],
+    "events": [],
+    "link_events": [],
+    "activity": [
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4100"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4101"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4102"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4103"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4104"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4105"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4106"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-bk-4109"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4110"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4111"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4112"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4113"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4114"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4115"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4116"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-lw-4119"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4120"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4121"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4122"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4123"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4124"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4125"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4126"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-pt-4129"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4130"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4131"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4132"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4133"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4134"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4135"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4136"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-sm-4139"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4140"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4141"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4142"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4143"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4144"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4145"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4146"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-qc-4149"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4150"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4151"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4152"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4153"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4154"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4155"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4156"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-dc-4159"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4160"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4161"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4162"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4163"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4164"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4165"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4166"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-mc-4169"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4170"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4171"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4172"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4173"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4174"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4175"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4176"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ft-4179"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4180"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4181"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4182"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4183"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4184"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4185"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4186"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-cl-4189"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4190"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4191"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4192"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4193"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4194"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4195"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4196"
+      },
+      {
+        "action": "bill_paid",
+        "target": "b-ab-4199"
+      }
+    ],
+    "pay_lead_days": 3,
+    "office_facts": "row rye-44 | rye sacks | on_hand 18 | on_order 6 | cents 5400"
+  }
+}

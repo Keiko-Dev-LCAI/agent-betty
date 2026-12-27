@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Betty page model",
+  "type": "object",
+  "required": ["elements"],
+  "additionalProperties": false,
+  "properties": {
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ref",
+          "role",
+          "name",
+          "value",
+          "checked",
+          "required",
+          "form",
+          "region",
+          "heading",
+          "amount_label"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "ref": {"type": "string"},
+          "role": {"type": "string"},
+          "name": {"type": "string"},
+          "value": {"type": "string"},
+          "checked": {"type": ["boolean", "null"]},
+          "required": {"type": "boolean"},
+          "form": {"type": "string"},
+          "region": {"type": "string"},
+          "heading": {"type": "string"},
+          "amount_label": {"type": "string"}
+        }
+      }
+    }
+  }
+}

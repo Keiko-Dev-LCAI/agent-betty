@@ -1,0 +1,17 @@
+.env
+data/
+__pycache__/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+venv/
+.venv/
+vapid.json
+session.secret
+*.pyc
+tests_eval/output/
+# Fetched by paperlibs.py, pinned by hash.
+static/vendor/pdfjs/
+static/vendor/tesseract/
+real-life.passed

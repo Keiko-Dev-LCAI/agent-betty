@@ -1,0 +1,2139 @@
+{
+  "format": "agentbetty-ask-eval-1",
+  "today": "2026-08-19",
+  "tz": "America/Denver",
+  "fields": {
+    "id": "stable question id",
+    "question": "the words Ask is given",
+    "kind": "period_total, overdue, top_vendor, due, missing, unanswerable, non_english, typo, or calendar",
+    "query": "the measure the code uses to compute the expected sentence",
+    "when": "the date-engine shape, or null",
+    "expect.bucket": "figure, due, fallback, or unclear",
+    "expect.text": "sentence from ask.answer_query, empty when the check is a date or the fallback",
+    "expect.cents": "last money figure in that sentence, or null",
+    "expect.due": "invoice due date when bucket is due",
+    "expect.ids": "bill ids the code counted"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How much was paid in August 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sat Aug 1 \u2013 Mon Aug 31 is $7,802.50.",
+        "cents": 780250,
+        "due": "",
+        "ids": [
+          "b-ab-4199",
+          "b-cl-4189",
+          "b-dc-4159",
+          "b-ft-4179",
+          "b-mc-4169",
+          "b-bk-4109",
+          "b-lw-4119",
+          "b-pt-4129",
+          "b-qc-4149",
+          "b-sm-4139"
+        ]
+      }
+    },
+    {
+      "id": "q02",
+      "question": "What was the paid total for July 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Wed Jul 1 \u2013 Fri Jul 31 is $6,565.00.",
+        "cents": 656500,
+        "due": "",
+        "ids": [
+          "b-ab-4190",
+          "b-bk-4100",
+          "b-cl-4180",
+          "b-dc-4150",
+          "b-ft-4170",
+          "b-lw-4110",
+          "b-mc-4160",
+          "b-pt-4120",
+          "b-qc-4140",
+          "b-sm-4130"
+        ]
+      }
+    },
+    {
+      "id": "q03",
+      "question": "How much was billed in 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "billed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Billed total for Thu Jan 1 \u2013 Thu Dec 31 is $36,262.50.",
+        "cents": 3626250,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-bk-4101",
+          "b-cl-4181",
+          "b-dc-4151",
+          "b-ft-4171",
+          "b-lw-4111",
+          "b-mc-4161",
+          "b-pt-4121",
+          "b-qc-4141",
+          "b-sm-4131",
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138",
+          "b-ab-4190",
+          "b-bk-4100",
+          "b-cl-4180",
+          "b-dc-4150",
+          "b-ft-4170",
+          "b-lw-4110",
+          "b-mc-4160",
+          "b-pt-4120",
+          "b-qc-4140",
+          "b-sm-4130",
+          "b-ab-4199",
+          "b-cl-4189",
+          "b-dc-4159",
+          "b-ft-4179",
+          "b-mc-4169",
+          "b-bk-4109",
+          "b-lw-4119",
+          "b-pt-4129",
+          "b-qc-4149",
+          "b-sm-4139",
+          "b-ab-4197",
+          "b-bk-4107",
+          "b-cl-4187",
+          "b-dc-4157",
+          "b-ft-4177",
+          "b-lw-4117",
+          "b-mc-4167",
+          "b-pt-4127",
+          "b-qc-4147",
+          "b-sm-4137"
+        ]
+      }
+    },
+    {
+      "id": "q04",
+      "question": "How much is still owed, with no date limit?",
+      "kind": "period_total",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Owed total is $15,192.50.",
+        "cents": 1519250,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138",
+          "b-ab-4197",
+          "b-bk-4107",
+          "b-cl-4187",
+          "b-dc-4157",
+          "b-ft-4177",
+          "b-lw-4117",
+          "b-mc-4167",
+          "b-pt-4127",
+          "b-qc-4147",
+          "b-sm-4137"
+        ]
+      }
+    },
+    {
+      "id": "q05",
+      "question": "How much was paid this week?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "week",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Mon Aug 17 \u2013 Sun Aug 23 is $2,182.50.",
+        "cents": 218250,
+        "due": "",
+        "ids": [
+          "b-bk-4109",
+          "b-lw-4119",
+          "b-pt-4129",
+          "b-qc-4149",
+          "b-sm-4139"
+        ]
+      }
+    },
+    {
+      "id": "q06",
+      "question": "How much was paid last week?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "week",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Mon Aug 10 \u2013 Sun Aug 16 is $5,620.00.",
+        "cents": 562000,
+        "due": "",
+        "ids": [
+          "b-ab-4199",
+          "b-cl-4189",
+          "b-dc-4159",
+          "b-ft-4179",
+          "b-mc-4169"
+        ]
+      }
+    },
+    {
+      "id": "q07",
+      "question": "How much was paid in March 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 3,
+        "year": 2026,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sun Mar 1 \u2013 Tue Mar 31 is $6,702.50.",
+        "cents": 670250,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-bk-4101",
+          "b-cl-4181",
+          "b-dc-4151",
+          "b-ft-4171",
+          "b-lw-4111",
+          "b-mc-4161",
+          "b-pt-4121",
+          "b-qc-4141",
+          "b-sm-4131"
+        ]
+      }
+    },
+    {
+      "id": "q08",
+      "question": "How much was paid from March 1 through March 31, 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "from": {
+          "unit": "day",
+          "count": 0,
+          "weekday": "",
+          "nth": 0,
+          "day_of_month": 1,
+          "month": 3,
+          "year": 2026,
+          "edge": "",
+          "plus_days": 0,
+          "side": ""
+        },
+        "to": {
+          "unit": "day",
+          "count": 0,
+          "weekday": "",
+          "nth": 0,
+          "day_of_month": 31,
+          "month": 3,
+          "year": 2026,
+          "edge": "",
+          "plus_days": 0,
+          "side": ""
+        }
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sun Mar 1 \u2013 Tue Mar 31 is $6,702.50.",
+        "cents": 670250,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-bk-4101",
+          "b-cl-4181",
+          "b-dc-4151",
+          "b-ft-4171",
+          "b-lw-4111",
+          "b-mc-4161",
+          "b-pt-4121",
+          "b-qc-4141",
+          "b-sm-4131"
+        ]
+      }
+    },
+    {
+      "id": "q09",
+      "question": "How much did Bramblekiln Supply get paid in 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Bramblekiln Supply",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Bramblekiln Supply for Thu Jan 1 \u2013 Thu Dec 31 is $250.75.",
+        "cents": 25075,
+        "due": "",
+        "ids": [
+          "b-bk-4101",
+          "b-bk-4100",
+          "b-bk-4109"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "question": "How much Grain was billed in 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "billed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "Grain",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Grain for Thu Jan 1 \u2013 Thu Dec 31 is $532.50.",
+        "cents": 53250,
+        "due": "",
+        "ids": [
+          "b-bk-4101",
+          "b-bk-4108",
+          "b-bk-4100",
+          "b-bk-4109",
+          "b-bk-4107"
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "question": "How much does the shop still owe Lumenwick Glassworks?",
+      "kind": "period_total",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Lumenwick Glassworks",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Lumenwick Glassworks is $556.75.",
+        "cents": 55675,
+        "due": "",
+        "ids": [
+          "b-lw-4118",
+          "b-lw-4117"
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "question": "How many bills are overdue?",
+      "kind": "overdue",
+      "query": {
+        "measure": "count",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": "overdue"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "10 bills.",
+        "cents": null,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138"
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "question": "What is the overdue total?",
+      "kind": "overdue",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": "overdue"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Owed total is $7,665.00.",
+        "cents": 766500,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138"
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "question": "Which overdue bills are from Mossbar Clay?",
+      "kind": "overdue",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "list",
+        "vendor": "Mossbar Clay",
+        "category": "",
+        "status": "overdue"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "MC-4168 $972.75 due 2026-07-03.",
+        "cents": 97275,
+        "due": "",
+        "ids": [
+          "b-mc-4168"
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "question": "Which vendor was paid the most in 2026?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "vendor",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Ashmere Boards for Thu Jan 1 \u2013 Thu Dec 31 is $3,963.25.",
+        "cents": 396325,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-ab-4190",
+          "b-ab-4199"
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "question": "Which vendor was paid the most this week?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "vendor",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "week",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Quillcork Paper for Mon Aug 17 \u2013 Sun Aug 23 is $711.50.",
+        "cents": 71150,
+        "due": "",
+        "ids": [
+          "b-qc-4149"
+        ]
+      }
+    },
+    {
+      "id": "q17",
+      "question": "Which category was billed the most in 2025?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "billed",
+        "detail": "",
+        "group_by": "category",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Board for Wed Jan 1 \u2013 Wed Dec 31 is $2,633.00.",
+        "cents": 263300,
+        "due": "",
+        "ids": [
+          "b-ab-4192",
+          "b-ab-4194"
+        ]
+      }
+    },
+    {
+      "id": "q18",
+      "question": "Which vendor do we owe the most?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "vendor",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Ashmere Boards is $2,756.75.",
+        "cents": 275675,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-ab-4197"
+        ]
+      }
+    },
+    {
+      "id": "q19",
+      "question": "When is invoice BK-4107 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-09-16",
+        "ids": [
+          "b-bk-4107"
+        ]
+      }
+    },
+    {
+      "id": "q20",
+      "question": "What day is BK-4108 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-07-03",
+        "ids": [
+          "b-bk-4108"
+        ]
+      }
+    },
+    {
+      "id": "q21",
+      "question": "When should LW-4118 be paid by its due date?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-07-03",
+        "ids": [
+          "b-lw-4118"
+        ]
+      }
+    },
+    {
+      "id": "q22",
+      "question": "When is the September Glass bill from Lumenwick Glassworks due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-09-16",
+        "ids": [
+          "b-lw-4117"
+        ]
+      }
+    },
+    {
+      "id": "q23",
+      "question": "When is invoice ZX-9091 due?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q24",
+      "question": "How much was invoice ZX-8844?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q25",
+      "question": "Did we record bill b-no-such-771?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q26",
+      "question": "What did we pay Quillcork Paper on invoice QC-9999?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q27",
+      "question": "What is the shop water account with the city utility?",
+      "kind": "unanswerable",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q28",
+      "question": "Who worked the Sunday bench shift?",
+      "kind": "unanswerable",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q29",
+      "question": "What is the wifi password for the loading dock?",
+      "kind": "unanswerable",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q30",
+      "question": "How many holiday hours did the night crew work in 2024?",
+      "kind": "unanswerable",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q31",
+      "question": "\u00bfCu\u00e1nto se pag\u00f3 en agosto de 2026?",
+      "kind": "non_english",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sat Aug 1 \u2013 Mon Aug 31 is $7,802.50.",
+        "cents": 780250,
+        "due": "",
+        "ids": [
+          "b-ab-4199",
+          "b-cl-4189",
+          "b-dc-4159",
+          "b-ft-4179",
+          "b-mc-4169",
+          "b-bk-4109",
+          "b-lw-4119",
+          "b-pt-4129",
+          "b-qc-4149",
+          "b-sm-4139"
+        ]
+      }
+    },
+    {
+      "id": "q32",
+      "question": "Combien d'factures sont en retard?",
+      "kind": "non_english",
+      "query": {
+        "measure": "count",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": "overdue"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "10 bills.",
+        "cents": null,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138"
+        ]
+      }
+    },
+    {
+      "id": "q33",
+      "question": "Wie viel ist noch offen, ohne Datumsgrenze?",
+      "kind": "non_english",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Owed total is $15,192.50.",
+        "cents": 1519250,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-bk-4108",
+          "b-cl-4188",
+          "b-dc-4158",
+          "b-ft-4178",
+          "b-lw-4118",
+          "b-mc-4168",
+          "b-pt-4128",
+          "b-qc-4148",
+          "b-sm-4138",
+          "b-ab-4197",
+          "b-bk-4107",
+          "b-cl-4187",
+          "b-dc-4157",
+          "b-ft-4177",
+          "b-lw-4117",
+          "b-mc-4167",
+          "b-pt-4127",
+          "b-qc-4147",
+          "b-sm-4137"
+        ]
+      }
+    },
+    {
+      "id": "q34",
+      "question": "Qual fornecedor recebeu mais em 2026?",
+      "kind": "non_english",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "vendor",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Ashmere Boards for Thu Jan 1 \u2013 Thu Dec 31 is $3,963.25.",
+        "cents": 396325,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-ab-4190",
+          "b-ab-4199"
+        ]
+      }
+    },
+    {
+      "id": "q35",
+      "question": "2026\u5e743\u6708\u4ed8\u4e86\u591a\u5c11\uff1f",
+      "kind": "non_english",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 3,
+        "year": 2026,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sun Mar 1 \u2013 Tue Mar 31 is $6,702.50.",
+        "cents": 670250,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-bk-4101",
+          "b-cl-4181",
+          "b-dc-4151",
+          "b-ft-4171",
+          "b-lw-4111",
+          "b-mc-4161",
+          "b-pt-4121",
+          "b-qc-4141",
+          "b-sm-4131"
+        ]
+      }
+    },
+    {
+      "id": "q36",
+      "question": "\u00bfCu\u00e1ndo vence la factura BK-4107?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-09-16",
+        "ids": [
+          "b-bk-4107"
+        ]
+      }
+    },
+    {
+      "id": "q37",
+      "question": "How much did Bramblkiln Suply get paid in 2026?",
+      "kind": "typo",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Bramblekiln Supply",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Bramblekiln Supply for Thu Jan 1 \u2013 Thu Dec 31 is $250.75.",
+        "cents": 25075,
+        "due": "",
+        "ids": [
+          "b-bk-4101",
+          "b-bk-4100",
+          "b-bk-4109"
+        ]
+      }
+    },
+    {
+      "id": "q38",
+      "question": "How much does the shop owe Lummenwick Glass?",
+      "kind": "typo",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Lumenwick Glassworks",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Lumenwick Glassworks is $556.75.",
+        "cents": 55675,
+        "due": "",
+        "ids": [
+          "b-lw-4118",
+          "b-lw-4117"
+        ]
+      }
+    },
+    {
+      "id": "q39",
+      "question": "Paid total for Ploverthred Mills in July 2026?",
+      "kind": "typo",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Ploverthread Mills",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Ploverthread Mills for Wed Jul 1 \u2013 Fri Jul 31 is $312.75.",
+        "cents": 31275,
+        "due": "",
+        "ids": [
+          "b-pt-4120"
+        ]
+      }
+    },
+    {
+      "id": "q40",
+      "question": "What did Sablemalt Wrks get paid in March 2026?",
+      "kind": "typo",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Sablemalt Works",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 3,
+        "year": 2026,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Sablemalt Works for Sun Mar 1 \u2013 Tue Mar 31 is $464.00.",
+        "cents": 46400,
+        "due": "",
+        "ids": [
+          "b-sm-4131"
+        ]
+      }
+    },
+    {
+      "id": "q41",
+      "question": "How much Paper was billed for Quilcork Paper in 2026?",
+      "kind": "typo",
+      "query": {
+        "measure": "billed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Quillcork Paper",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Quillcork Paper for Thu Jan 1 \u2013 Thu Dec 31 is $3,282.50.",
+        "cents": 328250,
+        "due": "",
+        "ids": [
+          "b-qc-4141",
+          "b-qc-4148",
+          "b-qc-4140",
+          "b-qc-4149",
+          "b-qc-4147"
+        ]
+      }
+    },
+    {
+      "id": "q42",
+      "question": "Draft a calendar entry for sometime soon.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q43",
+      "question": "Add a shop meeting on the 32nd of August.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q44",
+      "question": "Put a tasting on the calendar. The date is not set.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q45",
+      "question": "Schedule a call on the next blue moon.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q46",
+      "question": "Remind the shop about a visit, and do not name a day.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q47",
+      "question": "Draft lunch with the glass shop on a someday.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q48",
+      "question": "How many bills were paid in 2025?",
+      "kind": "period_total",
+      "query": {
+        "measure": "count",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": "paid"
+      },
+      "when": {
+        "unit": "year",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "20 bills for Wed Jan 1 \u2013 Wed Dec 31.",
+        "cents": null,
+        "due": "",
+        "ids": [
+          "b-ab-4192",
+          "b-bk-4102",
+          "b-cl-4182",
+          "b-dc-4152",
+          "b-ft-4172",
+          "b-lw-4112",
+          "b-mc-4162",
+          "b-pt-4122",
+          "b-qc-4142",
+          "b-sm-4132",
+          "b-ab-4194",
+          "b-bk-4104",
+          "b-cl-4184",
+          "b-dc-4154",
+          "b-ft-4174",
+          "b-lw-4114",
+          "b-mc-4164",
+          "b-pt-4124",
+          "b-qc-4144",
+          "b-sm-4134"
+        ]
+      }
+    },
+    {
+      "id": "q49",
+      "question": "List what was paid in July 2026.",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "list",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "AB-4190 $1,275.25, BK-4100 $37.75, CL-4180 $1,137.75, DC-4150 $725.25, FT-4170 $1,000.25, LW-4110 $175.25, MC-4160 $862.75, PT-4120 $312.75, QC-4140 $587.75, SM-4130 $450.25. Together $6,565.00 for Wed Jul 1 \u2013 Fri Jul 31.",
+        "cents": 656500,
+        "due": "",
+        "ids": [
+          "b-ab-4190",
+          "b-bk-4100",
+          "b-cl-4180",
+          "b-dc-4150",
+          "b-ft-4170",
+          "b-lw-4110",
+          "b-mc-4160",
+          "b-pt-4120",
+          "b-qc-4140",
+          "b-sm-4130"
+        ]
+      }
+    },
+    {
+      "id": "q50",
+      "question": "How much Thread was paid in 2026?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "Thread",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Thread for Thu Jan 1 \u2013 Thu Dec 31 is $1,075.75.",
+        "cents": 107575,
+        "due": "",
+        "ids": [
+          "b-pt-4121",
+          "b-pt-4120",
+          "b-pt-4129"
+        ]
+      }
+    },
+    {
+      "id": "q51",
+      "question": "How much is overdue at Driftline Cordage?",
+      "kind": "overdue",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Driftline Cordage",
+        "category": "",
+        "status": "overdue"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Driftline Cordage is $835.25.",
+        "cents": 83525,
+        "due": "",
+        "ids": [
+          "b-dc-4158"
+        ]
+      }
+    },
+    {
+      "id": "q52",
+      "question": "Which vendor was paid the most in July 2026?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "vendor",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Ashmere Boards for Wed Jul 1 \u2013 Fri Jul 31 is $1,275.25.",
+        "cents": 127525,
+        "due": "",
+        "ids": [
+          "b-ab-4190"
+        ]
+      }
+    },
+    {
+      "id": "q53",
+      "question": "When is PT-4127 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-09-16",
+        "ids": [
+          "b-pt-4127"
+        ]
+      }
+    },
+    {
+      "id": "q54",
+      "question": "How much is invoice AB-0001?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q55",
+      "question": "What is the owner birthday on file?",
+      "kind": "unanswerable",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q56",
+      "question": "Quanto foi pago na semana passada?",
+      "kind": "non_english",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "week",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Mon Aug 10 \u2013 Sun Aug 16 is $5,620.00.",
+        "cents": 562000,
+        "due": "",
+        "ids": [
+          "b-ab-4199",
+          "b-cl-4189",
+          "b-dc-4159",
+          "b-ft-4179",
+          "b-mc-4169"
+        ]
+      }
+    },
+    {
+      "id": "q57",
+      "question": "Combien a \u00e9t\u00e9 pay\u00e9 en mars 2026?",
+      "kind": "non_english",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "month",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 3,
+        "year": 2026,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Paid total for Sun Mar 1 \u2013 Tue Mar 31 is $6,702.50.",
+        "cents": 670250,
+        "due": "",
+        "ids": [
+          "b-ab-4191",
+          "b-bk-4101",
+          "b-cl-4181",
+          "b-dc-4151",
+          "b-ft-4171",
+          "b-lw-4111",
+          "b-mc-4161",
+          "b-pt-4121",
+          "b-qc-4141",
+          "b-sm-4131"
+        ]
+      }
+    },
+    {
+      "id": "q58",
+      "question": "How much was paid to Fenneltwine Goods in 2024?",
+      "kind": "period_total",
+      "query": {
+        "measure": "paid",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "Fenneltwine Goods",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": 0,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 2024,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Fenneltwine Goods for Mon Jan 1 \u2013 Tue Dec 31 is $2,110.50.",
+        "cents": 211050,
+        "due": "",
+        "ids": [
+          "b-ft-4175",
+          "b-ft-4173"
+        ]
+      }
+    },
+    {
+      "id": "q59",
+      "question": "How many open bills are in the Tin category?",
+      "kind": "period_total",
+      "query": {
+        "measure": "count",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "Tin",
+        "status": "owed"
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "2 bills.",
+        "cents": null,
+        "due": "",
+        "ids": [
+          "b-cl-4188",
+          "b-cl-4187"
+        ]
+      }
+    },
+    {
+      "id": "q60",
+      "question": "Block the kiln calendar for a date we have not picked.",
+      "kind": "calendar",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "unclear",
+        "text": "Which day?",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q61",
+      "question": "When is invoice BK-4107X due?",
+      "kind": "missing",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "fallback",
+        "text": "I couldn't find that. Check the Bills page.",
+        "cents": null,
+        "due": "",
+        "ids": []
+      }
+    },
+    {
+      "id": "q62",
+      "question": "How much was billed in 2025?",
+      "kind": "period_total",
+      "query": {
+        "measure": "billed",
+        "detail": "",
+        "group_by": "none",
+        "pick": "total",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": {
+        "unit": "year",
+        "count": -1,
+        "weekday": "",
+        "nth": 0,
+        "day_of_month": 0,
+        "month": 0,
+        "year": 0,
+        "edge": "",
+        "plus_days": 0,
+        "side": ""
+      },
+      "expect": {
+        "bucket": "figure",
+        "text": "Billed total for Wed Jan 1 \u2013 Wed Dec 31 is $13,955.00.",
+        "cents": 1395500,
+        "due": "",
+        "ids": [
+          "b-ab-4192",
+          "b-bk-4102",
+          "b-cl-4182",
+          "b-dc-4152",
+          "b-ft-4172",
+          "b-lw-4112",
+          "b-mc-4162",
+          "b-pt-4122",
+          "b-qc-4142",
+          "b-sm-4132",
+          "b-ab-4194",
+          "b-bk-4104",
+          "b-cl-4184",
+          "b-dc-4154",
+          "b-ft-4174",
+          "b-lw-4114",
+          "b-mc-4164",
+          "b-pt-4124",
+          "b-qc-4144",
+          "b-sm-4134"
+        ]
+      }
+    },
+    {
+      "id": "q63",
+      "question": "Which category do we owe the most for?",
+      "kind": "top_vendor",
+      "query": {
+        "measure": "owed",
+        "detail": "",
+        "group_by": "category",
+        "pick": "top",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "figure",
+        "text": "Board is $2,756.75.",
+        "cents": 275675,
+        "due": "",
+        "ids": [
+          "b-ab-4198",
+          "b-ab-4197"
+        ]
+      }
+    },
+    {
+      "id": "q64",
+      "question": "What date is PT-4128 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-07-03",
+        "ids": [
+          "b-pt-4128"
+        ]
+      }
+    },
+    {
+      "id": "q65",
+      "question": "What date is SM-4137 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-09-16",
+        "ids": [
+          "b-sm-4137"
+        ]
+      }
+    },
+    {
+      "id": "q66",
+      "question": "What date is SM-4138 due?",
+      "kind": "due",
+      "query": {
+        "measure": "",
+        "detail": "",
+        "group_by": "none",
+        "pick": "",
+        "vendor": "",
+        "category": "",
+        "status": ""
+      },
+      "when": null,
+      "expect": {
+        "bucket": "due",
+        "text": "",
+        "cents": null,
+        "due": "2026-07-03",
+        "ids": [
+          "b-sm-4138"
+        ]
+      }
+    }
+  ]
+}

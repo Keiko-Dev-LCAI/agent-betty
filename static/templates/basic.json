@@ -1,0 +1,11 @@
+{
+  "id": "basic",
+  "name": "Basic",
+  "categories": [
+    {"name": "General", "tax": false},
+    {"name": "Utilities", "tax": false},
+    {"name": "Rent", "tax": false}
+  ],
+  "fields": [],
+  "vendor_types": ["Supplier"]
+}

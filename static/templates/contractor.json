@@ -1,0 +1,17 @@
+{
+  "id": "contractor",
+  "name": "Contractor / trades",
+  "categories": [
+    {"name": "Materials", "tax": true},
+    {"name": "Subcontractors", "tax": false},
+    {"name": "Equipment rental", "tax": true},
+    {"name": "Fuel", "tax": true},
+    {"name": "Insurance", "tax": false},
+    {"name": "Permits", "tax": false}
+  ],
+  "fields": [
+    {"name": "Job number", "record": "bill", "type": "text", "required": false, "show": true, "options": ""},
+    {"name": "Trade", "record": "vendor", "type": "text", "required": false, "show": true, "options": ""}
+  ],
+  "vendor_types": ["Supplier", "Subcontractor", "Rental yard"]
+}

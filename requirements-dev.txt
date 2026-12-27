@@ -1,0 +1,17 @@
+# Tests only. The app image installs requirements.txt and still uses httpx.
+# httpx2 is the Pydantic-maintained fork. Hashes are the wheel and the sdist.
+httpx2==2.18.1 \
+    --hash=sha256:72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372 \
+    --hash=sha256:f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6
+ruff==0.17.8
+pip-audit==2.10.1
+time-machine==3.6.0
+hypothesis==6.177.3
+schemathesis==4.36.5
+pip-licenses==6.0.2
+prettytable==3.19.0
+wcwidth==0.9.6
+# Node only, not installed in the app image. tests/test_siwe_parse.py installs these under /tmp.
+# @spruceid/siwe-parser==3.0.0 Apache-2.0
+# @noble/hashes==1.8.2 MIT
+# apg-js==4.4.0 BSD-2-Clause
